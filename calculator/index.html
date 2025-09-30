@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="icon" href="calculator_12954.png" type="image/icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="center">
+
+        <div class="calculator-body">
+
+            <input type="text" name="display" id="display" readonly>
+
+            <div class="button-container">
+                
+                <button onclick="
+                display.value='';
+
+                // currentdisplay=' ';
+                // document.querySelector('#display').value=currentdisplay;
+                " class="operator">AC</button>
+
+                <button onclick="
+                display.value= display.value.toString().slice(0,-1);
+                
+                " class="operator">DE</button>
+
+                <button onclick="
+                display.value+='%';
+
+                // currentdisplay+='%';
+                // document.querySelector('#display').value=currentdisplay;
+                "class="operator">%</button>
+
+                <button onclick="
+                display.value+='/';
+
+                // currentdisplay+='/';
+                // document.querySelector('#display').value=currentdisplay;
+                "class="operator">/</button>
+
+                <button  onclick="
+                display.value+='7';
+                ">7</button>
+                <button onclick="
+                display.value+='8';
+                //or
+                // currentdisplay+='8';
+                // document.querySelector('#display').value=currentdisplay;
+                ">8</button>
+                <button onclick="
+                display.value+='9';
+
+                // currentdisplay+='9';
+                // document.querySelector('#display').value=currentdisplay;
+                ">9</button>
+
+
+                <button onclick="
+                display.value+='*';
+
+                // currentdisplay+='*';
+                // document.querySelector('#display').value=currentdisplay;
+                " class="operator">*</button>
+
+                <button onclick="
+                display.value+='4';
+
+                // currentdisplay+='4';
+                // document.querySelector('#display').value=currentdisplay;
+                ">4</button>
+
+                <button onclick="
+                display.value+='5';
+
+                // currentdisplay+='5';
+                // document.querySelector('#display').value=currentdisplay;
+                ">5</button>
+
+                <button onclick="
+                display.value+='6';
+
+                // currentdisplay+='6';
+                // document.querySelector('#display').value=currentdisplay;
+                ">6</button>
+
+                <button onclick="
+                display.value+='-';
+
+                // currentdisplay+='-';
+                // document.querySelector('#display').value=currentdisplay;
+                " class="operator">-</button>
+
+                <button onclick="
+                display.value+='1';
+
+                // currentdisplay+='1';
+                // document.querySelector('#display').value=currentdisplay;
+                ">1</button>
+
+                <button onclick="
+                display.value+='2';
+
+                // currentdisplay+='2';
+                // document.querySelector('#display').value=currentdisplay;
+                ">2</button>
+                <button onclick="
+                display.value+='3';
+
+                // currentdisplay+='3';
+                // document.querySelector('#display').value=currentdisplay;
+                ">3</button>
+
+                <button onclick="
+                display.value+='+';
+
+                // currentdisplay+='+';
+                // document.querySelector('#display').value=currentdisplay;
+                " class="operator">+</button>
+                <button onclick="
+                display.value+='00';
+
+                // currentdisplay+='00';
+                // document.querySelector('#display').value=currentdisplay;
+                ">00</button>
+
+                <button onclick="
+                display.value+='0';
+
+                // currentdisplay+='0';
+                // document.querySelector('#display').value=currentdisplay;
+                ">0</button>
+                <button onclick="
+                display.value+='.';
+
+                // currentdisplay+='.';
+                // document.querySelector('#display').value=currentdisplay;
+                "  class="operator">.</button>
+
+                <button  class="operator" onclick="
+                display.value=eval(display.value);
+
+                // currentdisplay=eval(currentdisplay);;
+                // document.querySelector('#display').value=currentdisplay;
+                " class="operator">=</button>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <!--
+
+    we can use another method in which we can use a script tag and defining it as shown below and adding the lines which we commented above in the onclick
+     <script>
+        let currentdisplay='';
+        document.querySelector('#display').value=currentdisplay;
+    </script> -->
+
+</body>
+
+</html>
